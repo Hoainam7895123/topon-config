@@ -1,0 +1,53 @@
+PODS:
+  - Flutter (1.0.0)
+  - Google-Mobile-Ads-SDK (12.14.0):
+    - GoogleUserMessagingPlatform (>= 1.1)
+  - GoogleUserMessagingPlatform (3.1.0)
+  - SmartdigimktSDK (6.5.43)
+  - thinkup_sdk (1.0.9):
+    - Flutter
+  - TPNiOS (6.5.34):
+    - TPNiOS/TPNSDK (= 6.5.34)
+  - TPNiOS/TPNSDK (6.5.34)
+  - TPNMediationAdmobAdapter (12.14.0.0):
+    - Google-Mobile-Ads-SDK (= 12.14.0)
+    - TPNiOS (>= 6.4.94)
+  - TPNMediationAdxSmartdigimktAdapter (6.5.43.0):
+    - SmartdigimktSDK (= 6.5.43)
+    - TPNiOS (>= 6.5.30)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - thinkup_sdk (from `.symlinks/plugins/thinkup_sdk/ios`)
+  - TPNiOS (= 6.5.34)
+  - TPNMediationAdmobAdapter (= 12.14.0.0)
+  - TPNMediationAdxSmartdigimktAdapter (= 6.5.43.0)
+
+SPEC REPOS:
+  trunk:
+    - Google-Mobile-Ads-SDK
+    - GoogleUserMessagingPlatform
+    - SmartdigimktSDK
+    - TPNiOS
+    - TPNMediationAdmobAdapter
+    - TPNMediationAdxSmartdigimktAdapter
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  thinkup_sdk:
+    :path: ".symlinks/plugins/thinkup_sdk/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  Google-Mobile-Ads-SDK: 4534fd2dfcd3f705c5485a6633c5188d03d4eed2
+  GoogleUserMessagingPlatform: befe603da6501006420c206222acd449bba45a9c
+  SmartdigimktSDK: 02bbd7ec062fb57028cb051110662b7377dcd3a4
+  thinkup_sdk: 6fb10ecaed1ca9cd2f51c299da919115fd1c9443
+  TPNiOS: 1c73817ea2283007e7b66b6a0882c43d0674b8c0
+  TPNMediationAdmobAdapter: e9f261613e2fec25af9a3c726ab367bb431277c3
+  TPNMediationAdxSmartdigimktAdapter: c0b33975f70d75511fcbadd87b631a3485f35613
+
+PODFILE CHECKSUM: c9ef502a8d79bbf007be8a636d3449279b742cf3
+
+COCOAPODS: 1.16.2
