@@ -1,20 +1,20 @@
 import 'dart:io';
 
 class Configuration {
-  static String appidStr = Platform.isIOS ? 'h69c34ae64bc55' : 'a62b013be01931';
+  static String appidStr = Platform.isIOS ? 'h69c34ae64bc55' : 'h68f8791a6a432';
 
   static String appidkeyStr = Platform.isIOS
       ? 'a3444276b691cc43de2178f797f33389c'
-      : 'c3d0d2a9a9d451b07e62b509659f7c97';
+      : 'a99ecb5202860c614fad911c8983e2815';
 
-  static String rewarderPlacementID = Platform.isIOS ? 'n69c34b203beef' : 'b62ecb800e1f84';
-  static String autoRewarderPlacementID = Platform.isIOS ? 'n69c34b203beef' : 'b62ecb800e1f84';
+  static String rewarderPlacementID = Platform.isIOS ? 'n69c34b203beef' : 'n696f32d369d23';
+  static String autoRewarderPlacementID = Platform.isIOS ? 'n69c34b203beef' : 'n69d36380e1172';
 
-  static String interstitialPlacementID = Platform.isIOS ? 'n69c34b1fb07c2' : 'b62b028b61c800';
-  static String autoInterstitialPlacementID = Platform.isIOS ? 'n69c34b1fb07c2' : 'b62b028b61c800';
+  static String interstitialPlacementID = Platform.isIOS ? 'n69c34b1fb07c2' : 'n696f3292c39b1';
+  static String autoInterstitialPlacementID = Platform.isIOS ? 'n69c34b1fb07c2' : 'n696f3292c39b1';
 
-  static String bannerPlacementID = Platform.isIOS ? 'n69c34b1f0cd5d' : 'b62b01a36e4572';
-  static String nativePlacementID = Platform.isIOS ? 'n69c34b20bd978' : 'b6305efb12d408';
+  static String bannerPlacementID = Platform.isIOS ? 'n69c34b1f0cd5d' : 'n696f32fd168a9';
+  static String nativePlacementID = Platform.isIOS ? 'n69c34b20bd978' : 'n696e4147dcd7f';
   static String splashPlacementID = Platform.isIOS ? 'b5c22f0e5cc7a0' : 'b62b0272f8762f';
 
   static String rewardedShowCustomExt = 'RewardedShowCustomExt';

@@ -56,7 +56,6 @@ class MyApp extends StatefulWidget {
 }
 
 class _MyAppState extends State<MyApp> {
-
   @override
   void initState() {
     super.initState();
@@ -68,8 +67,6 @@ class _MyAppState extends State<MyApp> {
 
   _setSDK() {
     InitManager.setLogEnabled();
-
-
 
     //展示GDPR+UMP弹窗，接收到关闭事件回调后在初始化SDK，应用在欧盟地区有发布需要使用
     InitManager.showGDPRConsentDialog();
@@ -221,9 +218,9 @@ class TPNDemoPageState extends State<TPNDemoPage> {
                     ),
                     const SizedBox(height: 20),
                     ButtonWithLabel(
-                        text: 'Show Native',
-                        placementID: Configuration.nativePlacementID,
-                        onPressed: () => NativeManager.startShowNativeAd(),
+                      text: 'Show Native',
+                      placementID: Configuration.nativePlacementID,
+                      onPressed: () => NativeManager.startShowNativeAd(),
                     ),
                     const SizedBox(height: 20),
                     ButtonWithLabel(
@@ -235,7 +232,10 @@ class TPNDemoPageState extends State<TPNDemoPage> {
                     ButtonWithLabel(
                       text: 'Automatic Load Ad',
                       placementID: '',
-                      onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (context) => AutomaticPage())),
+                      onPressed: () => Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => AutomaticPage())),
                     ),
                   ],
                 ),
